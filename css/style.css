@@ -26,6 +26,10 @@ a{
     display: flex;
     flex-wrap: nowrap;
 }
+
+html{
+    scroll-behavior: smooth;
+}
 /* common css end  */
 /* headding section start */
 
